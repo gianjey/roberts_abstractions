@@ -1,6 +1,6 @@
 #include <stdio.h>
-#include "../book_code/unix-xwindows/genlib.h"
-#include "../book_code/unix-xwindows/simpio.h"
+#include "../../book_code/unix-xwindows/genlib.h"
+#include "../../book_code/unix-xwindows/simpio.h"
 
 int main() {
 	double n1, n2, n3, average;

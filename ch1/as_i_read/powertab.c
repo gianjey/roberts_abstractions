@@ -5,7 +5,7 @@
  */
 
 #include <stdio.h>
-#include "../book_code/unix-xwindows/genlib.h"
+#include "../../book_code/unix-xwindows/genlib.h"
 
 /*
  * Constants
